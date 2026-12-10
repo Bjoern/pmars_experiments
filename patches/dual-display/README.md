@@ -6,7 +6,7 @@ for convenient one-step application. Apply one route only.**
 
 | File | Applies to | Result |
 | --- | --- | --- |
-| `0001-security-hardening.patch` | Preserved original 0.9.6-dev | Core security/bug fixes, server build and regression tests; unchanged from the previous series |
+| `0001-security-hardening.patch` | Preserved original 0.9.6-dev | Core security/bug fixes, server build and regression tests |
 | `0002-gdi-sdl3-displays.patch` | Original plus patch 1 | Final selectable GDI/SDL3 displays, makefile configuration, dependencies/build setup, display tests and documentation |
 | `pmars-0.9.6-dev-all.patch` | Preserved original 0.9.6-dev | Same final result as patches 1 and 2 together |
 
@@ -24,8 +24,8 @@ Previously, patch 1 was core hardening/bug fixes; patch 2 improved the SDL
 `0003-sdl3-static.patch` ported the SDL-only tree to SDL3. They were not a
 sequence to apply together.
 
-This new bundle retains patch 1 byte-for-byte and replaces all the display
-steps with a new patch 2. All old published patch files remain unchanged.
+Patch 1 preserves the upstream evaluator's license header and Stefan Strack's
+author credit. Patch 2 consolidates the earlier display steps. All old published patch files remain unchanged.
 Do not apply the new patch 2 over an old display patch or apply the combined
 patch to an already-patched tree. Start fresh as below. If only the original
 core patch has been applied, apply just this bundle's patch 2.

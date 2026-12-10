@@ -10,9 +10,9 @@
   ],
   "combined": "pmars-0.9.6-dev-all.patch",
   "patches": {
-    "0001-security-hardening.patch": "898277f5448fb69d9cc7557ef642904563c9dcc321cd305fc315202781fa50ef",
+    "0001-security-hardening.patch": "3adc4735aed0bd10ec2396f2fb96819d369bdf5fb64aad0e8070de338b3df882",
     "0002-gdi-sdl3-displays.patch": "6194fe883a5d63f3f70922c15f6edad5ce73929b463211f4a3bd165f85083700",
-    "pmars-0.9.6-dev-all.patch": "2a520e380f638895c451e4ca690e7327795fcfe8da2a9a44aa7aa2a583ceeb21"
+    "pmars-0.9.6-dev-all.patch": "3354f89dde67111a9c3476fd7cffb062f7413010acba93020cf2ae7fae047787"
   },
   "changed_files": {
     "0002-gdi-sdl3-displays.patch": [
@@ -147,7 +147,7 @@
     "src/config.h": "7159a4e8fe3feb27d39ff39d2c99bee04fca9381f301d697d802ca0c1610f9d6",
     "src/curdisp.c": "39f8e15f1def593e1b21a03a1bc2cd632e767a6725ec2aba078bb628ce90cde9",
     "src/disasm.c": "861ca93214a143da7bf83bef6875888575d907dfa91ec4af105da6f0dddec068",
-    "src/eval.c": "db04b39b04318693e63d1473b02e87324464f969c006e5372ead058ce69d712e",
+    "src/eval.c": "91ec9e7b5a286edf7e897c806f09a8a4949a3db198a3588da54b856d14e61b26",
     "src/fnt16.c": "3e3f3222d8399c0df61b252a681682dee6a2d17721316182f24b1a77c26c758c",
     "src/gdicore.c": "02b0231685ef5ee913a5aef33d9ca8a12e6ac195bda3d6b4a4bb9789f1b6fb61",
     "src/gdidisp.c": "45b6f10705937360cda8eac4b896617a65f8dac151965a2450ecdad14e76d938",
